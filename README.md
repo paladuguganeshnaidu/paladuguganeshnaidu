@@ -9,9 +9,9 @@
 <img width="850" alt="Building AI-powered systems · Full Stack Developer · Cybersecurity Enthusiast · Google Student Ambassador · Open Source Contributor · Always Learning, Always Building" src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=2200&pause=900&color=8B5CF6&center=true&vCenter=true&width=850&height=80&lines=Building+AI-Powered+Systems;Full+Stack+Developer;Cybersecurity+Enthusiast;Google+Student+Ambassador;Open+Source+Contributor;Always+Learning+Always+Building"/>
 
 <p>
-  <img height="36" alt="Profile views" src="https://komarev.com/ghpvc/?username=paladuguganeshnaidu&style=for-the-badge&color=blueviolet"/>
-  <img height="36" alt="GitHub followers" src="https://img.shields.io/github/followers/paladuguganeshnaidu?style=for-the-badge&label=Followers"/>
-  <img height="36" alt="GitHub stars" src="https://img.shields.io/github/stars/paladuguganeshnaidu?style=for-the-badge&label=Stars"/>
+  <img width="202" alt="Profile views" src="https://komarev.com/ghpvc/?username=paladuguganeshnaidu&style=for-the-badge&color=blueviolet"/>
+  <img width="177" alt="GitHub followers" src="https://img.shields.io/github/followers/paladuguganeshnaidu?style=for-the-badge&label=Followers"/>
+  <img width="123" alt="GitHub stars" src="https://img.shields.io/github/stars/paladuguganeshnaidu?style=for-the-badge&label=Stars"/>
 </p>
 
 </div>
@@ -43,17 +43,17 @@
 <h1 align="center">Current Focus</h1>
 
 <p align="center">
-  <img height="40" alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-00F7FF?style=for-the-badge"/>
-  <img height="40" alt="RAG Systems" src="https://img.shields.io/badge/RAG%20Systems-8b5cf6?style=for-the-badge"/>
+  <img width="137" alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-00F7FF?style=for-the-badge"/>
+  <img width="166" alt="RAG Systems" src="https://img.shields.io/badge/RAG%20Systems-8b5cf6?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img height="40" alt="Security Automation" src="https://img.shields.io/badge/Security%20Automation-111827?style=for-the-badge"/>
-  <img height="40" alt="Backend Engineering" src="https://img.shields.io/badge/Backend%20Engineering-2563eb?style=for-the-badge"/>
+  <img width="264" alt="Security Automation" src="https://img.shields.io/badge/Security%20Automation-111827?style=for-the-badge"/>
+  <img width="266" alt="Backend Engineering" src="https://img.shields.io/badge/Backend%20Engineering-2563eb?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img height="40" alt="Open Source" src="https://img.shields.io/badge/Open%20Source-10b981?style=for-the-badge"/>
+  <img width="169" alt="Open Source" src="https://img.shields.io/badge/Open%20Source-10b981?style=for-the-badge"/>
 </p>
 
 ---
@@ -120,9 +120,7 @@
 
 <h1 align="center">Contribution Activity</h1>
 
-<p align="center">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=paladuguganeshnaidu&theme=tokyo-night"/>
-</p>
+<h2 align="center"><a href="https://github.com/paladuguganeshnaidu#js-contribution-activity-description">View My GitHub Contributions</a></h2>
 
 ---
 
